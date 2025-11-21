@@ -34,5 +34,5 @@ Data Transfer Script: Implement a Python script on the Raspberry Pi 5 to:
 3. Securely transmit the data over the established 5G link to the central MongoDB instance.
 
 ## 3. Accessible Farmer Support System (Mobile App).
-1. Real-Time Multimodal Health Diagnostics: The app enables farmers to upload crop images for instant AI-based disease and pest classification, delivering the diagnosis and relevant information directly to the user.
+1. **Real-Time Multimodal Health Diagnostics:** The app enables farmers to upload crop images for instant AI-based disease and pest classification, delivering the diagnosis and relevant information directly to the user.
 2. Integrated Field Monitoring: It provides an interactive dashboard displaying real-time environmental data (temperature, humidity, soil moisture) collected by the Raspberry Pi 5 IoT endpoints, allowing farmers to contextualize crop health alerts with immediate field conditions.
